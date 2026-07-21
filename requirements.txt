@@ -1,0 +1,22 @@
+# Legal RAG — dependencias
+# Motor de IA: cliente OpenAI-compatible (habla con cualquier endpoint /v1, local o cloud).
+openai>=1.35.0
+
+# Vector store local
+chromadb>=0.5.5
+
+# Ingestión de documentos
+pypdf>=4.3.0            # PDF (fallback ligero)
+PyMuPDF>=1.24.0         # PDF robusto (fitz)
+
+# Interfaces
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+streamlit>=1.36.0
+
+# Config / util
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+
+# Tests
+pytest>=8.2.0

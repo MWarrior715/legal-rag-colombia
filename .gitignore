@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Secrets / config local
+.env
+
+# Vector store persistente (se regenera con scripts/build_corpus.py)
+chroma_db/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
